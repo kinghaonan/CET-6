@@ -16,7 +16,7 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript
 
 https://developer.mozilla.org/en-US/docs/Web/CSS
 
-![image-20260324165727022](./../../image/project/cet-6/review.png) 
+![revie](./image/1.png)
 
 ## ✨ 特性
 
